@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Development — Pixel Media</title>
+<meta name="description" content="Every page we ship is wired to the ad account from day one — Pixel, Conversions API, and a form that actually reports back. If it can't be measured, we don">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=3">
+<style>
+/* Critical header rules, inlined so a stale or partial styles.css can never
+   leave the Services menu expanded across the page. Keep in sync with the
+   .drop / .bar blocks in styles.css. */
+.bar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);border-bottom:1px solid #DFE6F1}
+.bar__in{width:100%;max-width:1180px;margin-inline:auto;padding:0 clamp(20px,5vw,40px);height:62px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;margin-right:auto}
+.brand__logo{height:30px;width:auto;display:block}
+.tabs{display:flex;gap:4px;align-items:center}
+.drop__t{display:inline-flex;align-items:center;gap:6px;appearance:none;background:none;border:0;cursor:pointer;font:500 14px/1 inherit;color:#5A6B87;padding:9px 13px;border-radius:8px}
+.drop__t svg{width:10px;height:6px;flex:none}
+.tabs a{font:500 14px/1 inherit;color:#5A6B87;text-decoration:none;padding:9px 13px;border-radius:8px}
+.drop{position:relative}
+.drop__m{position:absolute;top:calc(100% + 8px);left:0;z-index:50;width:min(92vw,340px);
+  opacity:0;visibility:hidden;background:#fff;border:1px solid #DFE6F1;border-radius:12px;padding:7px}
+.drop.is-open .drop__m{opacity:1;visibility:visible}
+.drop__m a{display:block;padding:10px 12px;text-decoration:none}
+.drop__m b{display:block}
+.drop__m small{display:block}
+.bar__cta{white-space:nowrap}
+@media (max-width:760px){.tabs{display:none}}
+</style>
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:image" content="../assets/logo-large.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="bar__in">
+    <a class="brand" href="../index.html" aria-label="Pixel Media, home">
+      <img class="brand__logo" src="../assets/logo.png" width="357" height="72" alt="Pixel Media — Meta ad agency and site development">
+    </a>
+    <nav class="tabs" aria-label="Sections">
+      <div class="drop">
+        <button class="drop__t" type="button" aria-expanded="false">Services
+          <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <div class="drop__m">
+        <a href="../services/website-development.html" aria-current="page"><b>Website Development</b><small>Landing, ecommerce, corporate, cinematic</small></a>
+        <a href="../services/web-app-development.html"><b>Web App Development</b><small>CRM, lead systems, WhatsApp automation</small></a>
+        <a href="../services/crypto-payment-gateway.html"><b>Crypto Payment Gateway</b><small>Accept USDT, BTC and ETH on your site</small></a>
+        <a href="../services/meta-advertising.html"><b>Meta Advertising</b><small>Facebook and Instagram lead campaigns</small></a>
+        <a href="../services/google-advertising.html"><b>Google Advertising</b><small>Search, Performance Max and YouTube</small></a>
+        <a href="../services/ai-performance-marketing.html"><b>AI Performance Marketing</b><small>Creative testing and budget automation</small></a>
+        </div>
+      </div>
+      <a href="../index.html#proof">Proof</a>
+      <a href="../index.html#process">Process</a>
+    </nav>
+    <a class="btn btn--go bar__cta" href="../index.html#contact">Book an audit</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Website Development</span></nav>
+    <p class="eyebrow">Website Development</p>
+    <h1 class="hero__h hero__h--svc">Sites built to <em>convert</em>, not just to launch.</h1>
+    <p class="hero__sub">Every page we ship is wired to the ad account from day one — Pixel, Conversions API, and a form that actually reports back. If it can't be measured, we don't build it.</p>
+    <div class="hero__cta">
+      <a class="btn btn--go" href="../index.html#contact">Book an audit</a>
+      <a class="btn btn--ghost" href="../index.html#proof">See the numbers</a>
+    </div>
+    <dl class="strip strip--svc"><div class="strip__c"><dt>Typical build</dt><dd>2–5 weeks</dd></div><div class="strip__c"><dt>Lighthouse target</dt><dd>90+</dd></div><div class="strip__c"><dt>Tracking</dt><dd>Pixel + CAPI</dd></div><div class="strip__c"><dt>Handover</dt><dd>Full source</dd></div></dl>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <header class="head"><p class="eyebrow">What we build</p><h2 class="head__h">Four kinds of build, depending on what the page has to do.</h2></header>
+    
+      <article class="svc">
+        <div class="svc__t">
+          <h3 class="svc__h">Landing pages</h3>
+          <p class="svc__p">One page, one action. Form above the fold, proof underneath, and nothing competing for the click. This is what most ad traffic should hit — a landing page beats a homepage on cost per lead almost every time.</p>
+        </div>
+        <div class="svc__v"><figure class="mock">
+  <div class="mock__bar"><span class="mock__d"></span><span class="mock__d"></span><span class="mock__d"></span>
+    <span class="mock__url">clientsite.in/apply</span></div>
+  <div class="mock__body">
+<div class="mk mk--hero">
+  <div class="mk-nav"><span class="mk-logo"></span><span class="mk-links"><span class="mk-bar" style="width:14%;height:6px"></span><span class="mk-bar" style="width:14%;height:6px"></span><span class="mk-bar" style="width:14%;height:6px"></span></span><span class="mk-btn"></span></div>
+  <div class="mk-pad">
+    <span class="mk-bar" style="width:74%;height:17px"></span><span class="mk-bar" style="width:52%;height:17px"></span>
+    <div class="mk-sp"></div><span class="mk-bar mk-bar--mute" style="width:88%;height:6px"></span><span class="mk-bar mk-bar--mute" style="width:70%;height:6px"></span>
+    <div class="mk-row"><span class="mk-cta"></span><span class="mk-cta mk-cta--g"></span></div>
+    <div class="mk-form"><span class="mk-fi"></span><span class="mk-fi"></span><span class="mk-fs"></span></div>
+  </div>
+</div></div>
+  <figcaption class="mock__cap">Lead-capture landing page — form above the fold, one action</figcaption>
+</figure></div>
+      </article>
+      <article class="svc svc--flip">
+        <div class="svc__t">
+          <h3 class="svc__h">Ecommerce sites</h3>
+          <p class="svc__p">Catalogue, cart, checkout, and the event tracking that makes ROAS reportable. Built on Shopify or WooCommerce where that fits, custom where it doesn't.</p>
+        </div>
+        <div class="svc__v"><figure class="mock">
+  <div class="mock__bar"><span class="mock__d"></span><span class="mock__d"></span><span class="mock__d"></span>
+    <span class="mock__url">clientstore.in/collections</span></div>
+  <div class="mock__body">
+<div class="mk">
+  <div class="mk-nav"><span class="mk-logo"></span><span class="mk-links"><span class="mk-bar" style="width:18%;height:6px"></span><span class="mk-bar" style="width:18%;height:6px"></span></span><span class="mk-cart"></span></div>
+  <div class="mk-pad">
+    <span class="mk-bar" style="width:46%;height:12px"></span><div class="mk-sp"></div>
+    <div class="mk-grid mk-grid--4">
+      <span class="mk-card"><i class="mk-img"></i><span class="mk-bar" style="width:80%;height:6px"></span><span class="mk-bar mk-bar--brand" style="width:44%;height:6px"></span></span>
+      <span class="mk-card"><i class="mk-img"></i><span class="mk-bar" style="width:70%;height:6px"></span><span class="mk-bar mk-bar--brand" style="width:44%;height:6px"></span></span>
+      <span class="mk-card"><i class="mk-img"></i><span class="mk-bar" style="width:86%;height:6px"></span><span class="mk-bar mk-bar--brand" style="width:44%;height:6px"></span></span>
+      <span class="mk-card"><i class="mk-img"></i><span class="mk-bar" style="width:62%;height:6px"></span><span class="mk-bar mk-bar--brand" style="width:44%;height:6px"></span></span>
+    </div>
+  </div>
+</div></div>
+  <figcaption class="mock__cap">Ecommerce catalogue — filters, grid, one-tap checkout</figcaption>
+</figure></div>
+      </article>
+      <article class="svc">
+        <div class="svc__t">
+          <h3 class="svc__h">Corporate sites</h3>
+          <p class="svc__p">For businesses that get judged on their website before the first call — services, credentials, team, and a contact route that doesn't go to a dead inbox.</p>
+        </div>
+        <div class="svc__v"><figure class="mock">
+  <div class="mock__bar"><span class="mock__d"></span><span class="mock__d"></span><span class="mock__d"></span>
+    <span class="mock__url">clientgroup.com</span></div>
+  <div class="mock__body">
+<div class="mk">
+  <div class="mk-nav"><span class="mk-logo"></span><span class="mk-links"><span class="mk-bar" style="width:12%;height:6px"></span><span class="mk-bar" style="width:12%;height:6px"></span><span class="mk-bar" style="width:12%;height:6px"></span><span class="mk-bar" style="width:12%;height:6px"></span></span><span class="mk-btn"></span></div>
+  <div class="mk-pad">
+    <span class="mk-bar" style="width:64%;height:15px"></span><div class="mk-sp"></div><span class="mk-bar mk-bar--mute" style="width:84%;height:6px"></span>
+    <div class="mk-grid mk-grid--3">
+      <span class="mk-card mk-card--tall"><span class="mk-bar mk-bar--brand" style="width:40%;height:7px"></span><span class="mk-bar mk-bar--mute" style="width:88%;height:5px"></span><span class="mk-bar mk-bar--mute" style="width:72%;height:5px"></span></span>
+      <span class="mk-card mk-card--tall"><span class="mk-bar mk-bar--brand" style="width:40%;height:7px"></span><span class="mk-bar mk-bar--mute" style="width:82%;height:5px"></span><span class="mk-bar mk-bar--mute" style="width:66%;height:5px"></span></span>
+      <span class="mk-card mk-card--tall"><span class="mk-bar mk-bar--brand" style="width:40%;height:7px"></span><span class="mk-bar mk-bar--mute" style="width:90%;height:5px"></span><span class="mk-bar mk-bar--mute" style="width:58%;height:5px"></span></span>
+    </div>
+  </div>
+</div></div>
+  <figcaption class="mock__cap">Corporate site — services, credentials, investor-safe tone</figcaption>
+</figure></div>
+      </article>
+      <article class="svc svc--flip">
+        <div class="svc__t">
+          <h3 class="svc__h">Cinematic websites</h3>
+          <p class="svc__p">Full-bleed video, scroll-driven sequences, and motion that carries the brand. Heavier to build and only worth it when the product is visual — we'll tell you if it isn't.</p>
+        </div>
+        <div class="svc__v"><figure class="mock">
+  <div class="mock__bar"><span class="mock__d"></span><span class="mock__d"></span><span class="mock__d"></span>
+    <span class="mock__url">clientstudio.com</span></div>
+  <div class="mock__body">
+<div class="mk mk--dark">
+  <div class="mk-nav mk-nav--dark"><span class="mk-logo mk-logo--l"></span><span class="mk-links"><span class="mk-bar" style="width:14%;height:6px"></span><span class="mk-bar" style="width:14%;height:6px"></span></span></div>
+  <div class="mk-stage">
+    <span class="mk-glow"></span>
+    <span class="mk-ttl"><span class="mk-bar mk-bar--l" style="width:70%;height:20px"></span><span class="mk-bar mk-bar--l" style="width:44%;height:20px"></span></span>
+    <span class="mk-scroll"></span>
+  </div>
+  <div class="mk-strip"><span class="mk-bar mk-bar--l" style="width:20%;height:5px"></span><span class="mk-bar mk-bar--l" style="width:20%;height:5px"></span><span class="mk-bar mk-bar--l" style="width:20%;height:5px"></span></div>
+</div></div>
+  <figcaption class="mock__cap">Cinematic site — full-bleed motion, scroll-driven story</figcaption>
+</figure></div>
+      </article>
+    
+  </div>
+</section>
+
+<section class="band band--ink">
+  <div class="wrap">
+    <header class="head head--ink"><p class="eyebrow">How it runs</p><h2 class="head__h">From first call to live</h2></header>
+    <ol class="steps steps--ink"><li class="step"><p class="step__n">Step 1</p><h3 class="step__h">Scope</h3><p class="step__p">We agree the pages, the one action each must drive, and what gets tracked.</p></li><li class="step"><p class="step__n">Step 2</p><h3 class="step__h">Design</h3><p class="step__p">Layout and type direction first, in the browser, not a static mockup.</p></li><li class="step"><p class="step__n">Step 3</p><h3 class="step__h">Build</h3><p class="step__p">Responsive, fast, accessible. Pixel and CAPI wired before launch.</p></li><li class="step"><p class="step__n">Step 4</p><h3 class="step__h">Handover</h3><p class="step__p">You get the source, the hosting, and the tracking documentation.</p></li></ol>
+  </div>
+</section>
+
+<section class="band band--cta">
+  <div class="wrap cta cta--mid">
+    <div class="cta__l">
+      <h2 class="cta__h">Tell us what this needs to do.</h2>
+      <p class="cta__p">Describe the job in a line or two and we'll come back with scope, timeline and a number. Free, and useful even if you don't hire us.</p>
+      <a class="btn btn--go" href="../index.html#contact">Start the conversation</a>
+    </div>
+    <div class="cta__r">
+      <p class="cta__lab">Other services</p>
+      <ul class="rel"><li><a href="web-app-development.html">Web App Development</a></li><li><a href="crypto-payment-gateway.html">Crypto Payment Gateway</a></li><li><a href="meta-advertising.html">Meta Advertising</a></li><li><a href="google-advertising.html">Google Advertising</a></li><li><a href="ai-performance-marketing.html">AI Performance Marketing</a></li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p class="foot__b">Pixel&nbsp;Media</p>
+    <p class="foot__t">Meta ad agency · Site development</p>
+    <p class="foot__l"><a href="mailto:hello@pixelmedia.in">hello@pixelmedia.in</a></p>
+    <p class="foot__c">Campaign data shown is from Pixel Media's own Meta Ads Manager account. Interface visuals on service pages are illustrative mockups of the kind of product we build, not screenshots of delivered client systems. Past performance on one account does not guarantee the same result on another.</p>
+  </div>
+</footer>
+<script src="../services.js?v=3"></script>
+</body>
+</html>
