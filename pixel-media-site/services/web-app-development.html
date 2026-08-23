@@ -8,7 +8,29 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../styles.css?v=3">
+<style>
+/* Critical header rules, inlined so a stale or partial styles.css can never
+   leave the Services menu expanded across the page. Keep in sync with the
+   .drop / .bar blocks in styles.css. */
+.bar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);border-bottom:1px solid #DFE6F1}
+.bar__in{width:100%;max-width:1180px;margin-inline:auto;padding:0 clamp(20px,5vw,40px);height:62px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;margin-right:auto}
+.brand__logo{height:30px;width:auto;display:block}
+.tabs{display:flex;gap:4px;align-items:center}
+.drop__t{display:inline-flex;align-items:center;gap:6px;appearance:none;background:none;border:0;cursor:pointer;font:500 14px/1 inherit;color:#5A6B87;padding:9px 13px;border-radius:8px}
+.drop__t svg{width:10px;height:6px;flex:none}
+.tabs a{font:500 14px/1 inherit;color:#5A6B87;text-decoration:none;padding:9px 13px;border-radius:8px}
+.drop{position:relative}
+.drop__m{position:absolute;top:calc(100% + 8px);left:0;z-index:50;width:min(92vw,340px);
+  opacity:0;visibility:hidden;background:#fff;border:1px solid #DFE6F1;border-radius:12px;padding:7px}
+.drop.is-open .drop__m{opacity:1;visibility:visible}
+.drop__m a{display:block;padding:10px 12px;text-decoration:none}
+.drop__m b{display:block}
+.drop__m small{display:block}
+.bar__cta{white-space:nowrap}
+@media (max-width:760px){.tabs{display:none}}
+</style>
 <link rel="icon" href="../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta property="og:image" content="../assets/logo-large.png">
@@ -187,6 +209,6 @@
     <p class="foot__c">Campaign data shown is from Pixel Media's own Meta Ads Manager account. Interface visuals on service pages are illustrative mockups of the kind of product we build, not screenshots of delivered client systems. Past performance on one account does not guarantee the same result on another.</p>
   </div>
 </footer>
-<script src="../services.js"></script>
+<script src="../services.js?v=3"></script>
 </body>
 </html>
