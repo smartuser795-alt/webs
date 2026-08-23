@@ -14,6 +14,9 @@ python3 -m http.server 8000 --directory pixel-media-site
 | `index.html` | Page markup. Logo is inline SVG — no image file needed. |
 | `styles.css` | All styles. Design tokens are the `:root` block at the top. |
 | `script.js` | Campaign data, the sortable proof table, the hero animation, form validation. |
+| `services/` | Six generated service pages. **Do not edit these by hand** — run `build.py`. |
+| `build.py` | Content + generator for the service pages and the nav. Edit content here. |
+| `services.js` | The Services dropdown menu (loaded on every page). |
 | `assets/` | Drop your Ads Manager screenshots here (see below). |
 
 ## Adding your Ads Manager screenshots
@@ -32,6 +35,42 @@ The "Exports from Ads Manager" block stays hidden while those files are missing 
 appears on its own once they exist — any file you don't add is skipped individually.
 Compress them first (WebP or PNG under ~300 KB each); they're wide tables, so legibility
 matters more than resolution.
+
+## Service pages
+
+Six pages under `services/`, reachable from the Services dropdown in the nav:
+
+| Page | Covers |
+|---|---|
+| `website-development.html` | Landing pages, ecommerce, corporate, cinematic |
+| `web-app-development.html` | FX broker CRM, lead management, WhatsApp automation, crypto gateway |
+| `crypto-payment-gateway.html` | Hosted checkout, reconciliation, webhooks |
+| `meta-advertising.html` | Lead campaigns, awareness, creative, CAPI |
+| `google-advertising.html` | Search, Performance Max, YouTube, conversion import |
+| `ai-performance-marketing.html` | Creative volume, fatigue detection, budget signals |
+
+**These are generated files.** Edit the `PAGES` dict in `build.py`, then:
+
+```bash
+python3 build.py
+```
+
+That rewrites all six pages and re-syncs the nav on `index.html`. Adding a service
+means adding one entry to `NAV` and one to `PAGES` — the menu, the "other services"
+list, and the page all follow.
+
+### About the interface visuals
+
+The screens on the service pages are **CSS mockups, not screenshots of delivered
+client work.** They are built from `<div>`s and CSS in `build.py` (the `M` dict), so
+they stay crisp at any zoom and add no image weight.
+
+They are labelled as illustrative in the footer disclaimer on every service page.
+Keep that wording. Presenting invented interfaces as real client systems is a
+misrepresentation, and for a lead-gen agency selling to businesses it is the kind
+of claim that is easy to check and expensive to get caught on. When you have real
+client work you are permitted to show, replace the mockups with actual screenshots
+and drop the disclaimer sentence.
 
 ## Editing the numbers
 
@@ -60,12 +99,15 @@ changes.
 Type: **Archivo** (display, variable width axis) / **Instrument Sans** (body) /
 **IBM Plex Mono** (all figures and labels). Loaded from Google Fonts.
 
-## Two things to change before publishing
+## Three things to change before publishing
 
 1. **The form doesn't submit anywhere.** It validates and shows a confirmation, but
    posts nothing. Wire it to your form handler (Formspree, Netlify Forms, or your own
    endpoint) in the submit handler at the bottom of `script.js`.
 2. **Placeholder email.** `hello@pixelmedia.in` in the footer is invented — replace it.
+3. **Service page claims.** Build timelines, stack choices and Lighthouse targets on the
+   service pages are reasonable defaults, not measured commitments. Check each one
+   against what you actually deliver before this goes live.
 
 ## Notes on the copy
 

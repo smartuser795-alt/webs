@@ -40,9 +40,21 @@
     </a>
 
     <nav class="tabs" aria-label="Sections">
-      <a href="#proof">Proof</a>
-      <a href="#services">Services</a>
-      <a href="#process">Process</a>
+      <div class="drop">
+        <button class="drop__t" type="button" aria-expanded="false">Services
+          <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <div class="drop__m">
+        <a href="services/website-development.html"><b>Website Development</b><small>Landing, ecommerce, corporate, cinematic</small></a>
+        <a href="services/web-app-development.html"><b>Web App Development</b><small>CRM, lead systems, WhatsApp automation</small></a>
+        <a href="services/crypto-payment-gateway.html"><b>Crypto Payment Gateway</b><small>Accept USDT, BTC and ETH on your site</small></a>
+        <a href="services/meta-advertising.html"><b>Meta Advertising</b><small>Facebook and Instagram lead campaigns</small></a>
+        <a href="services/google-advertising.html"><b>Google Advertising</b><small>Search, Performance Max and YouTube</small></a>
+        <a href="services/ai-performance-marketing.html"><b>AI Performance Marketing</b><small>Creative testing and budget automation</small></a>
+        </div>
+      </div>
+      <a href="index.html#proof">Proof</a>
+      <a href="index.html#process">Process</a>
     </nav>
 
     <a class="btn btn--go bar__cta" href="#contact">Book an audit</a>
@@ -273,6 +285,7 @@
   </div>
 </footer>
 
+<script src="services.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
