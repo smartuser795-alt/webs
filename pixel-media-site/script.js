@@ -194,6 +194,15 @@ draw();
   }
 
   Array.prototype.forEach.call(imgs, function(img){
+    /* probe the webp the browser will actually use, so the png fallback
+       isn't downloaded purely to test that it exists */
+    var src = img.getAttribute('src');
+    var pic = img.parentNode;
+    if (pic && pic.tagName === 'PICTURE') {
+      var s = pic.querySelector('source[srcset]');
+      if (s) { src = s.getAttribute('srcset'); }
+    }
+
     var probe = new Image();
     probe.onload  = function(){ ok += 1; settle(); };
     probe.onerror = function(){
@@ -201,7 +210,7 @@ draw();
       if (fig) { fig.remove(); }
       settle();
     };
-    probe.src = img.getAttribute('src');
+    probe.src = src;
   });
 })();
 

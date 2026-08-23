@@ -285,6 +285,9 @@ HEAD = '''<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:image" content="../assets/logo-large.png">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -292,12 +295,7 @@ HEAD = '''<!DOCTYPE html>
 <header class="bar">
   <div class="bar__in">
     <a class="brand" href="../index.html" aria-label="Pixel Media, home">
-      <svg class="brand__mark" viewBox="0 0 64 72" aria-hidden="true">
-        <defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B86FF"/><stop offset="1" stop-color="#10357F"/></linearGradient></defs>
-        <g fill="url(#pg)"><rect x="2" y="20" width="6" height="6"/><rect x="10" y="12" width="5" height="5"/><rect x="2" y="34" width="4" height="4"/><rect x="9" y="42" width="6" height="6"/><rect x="1" y="50" width="5" height="5"/><rect x="12" y="56" width="4" height="4"/><rect x="16" y="26" width="4" height="4"/><rect x="17" y="47" width="3" height="3"/></g>
-        <path fill="url(#pg)" d="M22 6h20a17 17 0 0 1 0 34h-8v14l-12-9V6z"/><path fill="#fff" d="M34 16h7a7 7 0 0 1 0 14h-7V16z"/>
-      </svg>
-      <span class="brand__word"><b>PIXEL</b><i>MEDIA</i></span>
+      <img class="brand__logo" src="../assets/logo.png" width="357" height="72" alt="Pixel Media — Meta ad agency and site development">
     </a>
     {nav}
     <a class="btn btn--go bar__cta" href="../index.html#contact">Book an audit</a>

@@ -77,6 +77,8 @@ img{max-width:100%;display:block}
   height:62px;display:flex;align-items:center;gap:24px;
 }
 .brand{display:flex;align-items:center;gap:9px;text-decoration:none;margin-right:auto}
+.brand__logo{height:30px;width:auto;display:block}
+@media (max-width:420px){ .brand__logo{height:25px} }
 .brand__mark{width:26px;height:29px;flex:none}
 .brand__word{font-family:var(--disp);font-stretch:112%;font-size:19px;letter-spacing:-.01em;white-space:nowrap}
 .brand__word b{font-weight:800;color:var(--ink)}

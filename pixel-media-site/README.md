@@ -19,11 +19,37 @@ python3 -m http.server 8000 --directory pixel-media-site
 | `services.js` | The Services dropdown menu (loaded on every page). |
 | `assets/` | Drop your Ads Manager screenshots here (see below). |
 
-## Adding your Ads Manager screenshots
+## Deploying to Hostinger (or any cPanel host)
 
-The page already shows your campaign data as a live, sortable HTML table, so it works
-with an empty `assets/` folder. To *also* show the raw exports, save the three
-screenshots with these exact names:
+Upload the contents of `public_html.zip` into `public_html/` and extract there.
+
+**Delete `default.php` if it is present.** Hostinger drops that file into new
+accounts, and because PHP sorts ahead of HTML in the default DirectoryIndex order,
+Apache serves it instead of `index.html` — the site looks like it "isn't loading"
+when in fact the placeholder is winning. The included `.htaccess` also forces
+`index.html` first, but removing `default.php` is the real fix.
+
+The `.htaccess` additionally enables gzip, sets cache headers, and allows
+extension-less URLs (`/services/meta-advertising` works without `.html`).
+
+## Images
+
+| File | Used for | Size |
+|---|---|---|
+| `assets/logo.png` | Header logo (also `logo.webp`) | 11 KB |
+| `assets/logo-large.png` | `og:image` for link previews | 147 KB |
+| `favicon.png`, `apple-touch-icon.png` | Browser tab and iOS home screen | 6 / 27 KB |
+| `assets/proof-*.png` + `.webp` | The three Ads Manager exports | ~80 KB each as WebP |
+
+The Ads Manager screenshots are served through `<picture>`: browsers take the WebP
+(~80 KB), and the PNG stays as a fallback. They came in at 1.2 MB each as raw PNG —
+about 3.6 MB of the page load — so they were resized to 1500px wide and re-encoded.
+
+## Adding or replacing Ads Manager screenshots
+
+The page shows the campaign data as a live sortable table regardless, so it works
+with an empty `assets/` folder. To *also* show raw exports, use these exact names
+(spelling matters — a typo silently hides the image):
 
 ```
 assets/proof-leads.png      # the 8-campaign view, cost per lead column
